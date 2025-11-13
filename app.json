@@ -28,7 +28,11 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    
-    "owner": "missmn" 
+    "owner": "missmn",
+    "extra": {
+      "eas": {
+        "projectId": "771d1ab0-6eaf-49d2-a293-062179bbbd5c"
+      }
+    }
   }
 }
