@@ -349,7 +349,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 
 // -----------------------------------------------------------------
-const BACKEND_URL = 'http://bookxchange-backend-production.up.railway.app'; // <-- Use your laptop's IP!
+const BACKEND_URL = 'http://192.168.1.6:5000'; // <-- Use your laptop's IP!
 // -----------------------------------------------------------------
 
 export default function AddBookScreen({ navigation }) {

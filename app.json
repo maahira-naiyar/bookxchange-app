@@ -26,6 +26,7 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "usesCleartextTraffic": true ,
       "package": "com.missmn.bookxchange",
       "versionCode": 1
     },

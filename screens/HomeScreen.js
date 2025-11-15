@@ -336,7 +336,7 @@ import { useFocusEffect } from '@react-navigation/native'; // Import this
 // -----------------------------------------------------------------
 // 1. IMPORTANT: REPLACE THIS IP WITH YOUR OWN LAPTOP'S IP
 // -----------------------------------------------------------------
-const BACKEND_URL = 'http://bookxchange-backend-production.up.railway.app'; // <-- Use your laptop's IP!
+const BACKEND_URL = 'http://192.168.1.6:5000'; // <-- Use your laptop's IP!
 // -----------------------------------------------------------------
 
 // --- Mock Categories ---

@@ -152,7 +152,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 // -----------------------------------------------------------------
 // IMPORTANT: REPLACE THIS IP WITH YOUR OWN LAPTOP'S IP
 // -----------------------------------------------------------------
-const BACKEND_URL = 'http://bookxchange-backend-production.up.railway.app'; // <-- Use your laptop's IP!
+const BACKEND_URL = 'http://192.168.1.6:5000'; // <-- Use your laptop's IP!
 // -----------------------------------------------------------------
 
 // We get 'navigation' as a prop from the navigator
